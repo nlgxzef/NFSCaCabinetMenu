@@ -1,0 +1,13 @@
+.vs/
+Release/
+*.user
+*.log
+__pycache__/
+
+# GVR's files, in case the menu is set up in this folder
+/Audio/
+/Textures/
+/Video/
+/bin/
+*.am
+/resolutions.dat
